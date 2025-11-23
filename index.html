@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bouton Gendarmerie</title>
+  <style>
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#0b0d12;
+      font-family:system-ui, sans-serif;
+    }
+    button{
+      padding:14px 22px;
+      border:none;
+      border-radius:12px;
+      background:#7c5cff;
+      color:white;
+      font-size:18px;
+      cursor:pointer;
+    }
+    button:hover{ background:#6a4be0; }
+  </style>
+</head>
+<body>
+
+  <button id="go">Aller sur la Gendarmerie</button>
+
+  <script>
+    const btn = document.getElementById("go");
+    btn.addEventListener("click", () => {
+      // ouvre dans un nouvel onglet (marche même si ton environnement bloque les redirections)
+      window.open("https://www.gendarmerie.interieur.gouv.fr/", "_blank");
+    });
+  </script>
+
+</body>
+</html>
